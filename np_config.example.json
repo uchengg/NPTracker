@@ -1,0 +1,22 @@
+{
+  "game_id": "YOUR_GAME_ID",
+  "api_key": "YOUR_API_CODE",
+  "map": {
+    "flip_vertical": "auto",
+    "flip_horizontal": false,
+    "figure_width": 16,
+    "figure_height": 12,
+    "owned_line_width": 2.8,
+    "unowned_line_width": 1.5,
+    "highlight_ownership_changes": true,
+    "show_star_names": false,
+    "player_colors": {}
+  },
+  "dashboard": {
+    "default_sort": "stars",
+    "sort_descending": true,
+    "increase_color": "#d62728",
+    "decrease_color": "#008000",
+    "show_zero_change": false
+  }
+}

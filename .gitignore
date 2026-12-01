@@ -1,0 +1,6 @@
+np_config.json
+neptune_pride/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
